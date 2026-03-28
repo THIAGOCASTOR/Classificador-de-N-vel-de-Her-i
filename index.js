@@ -1,0 +1,30 @@
+const prompt = require('prompt-sync')();
+
+let nome = prompt("Qual é o nome do herói?");
+let xp = parseInt(prompt("Digite o XP do herói:"))
+
+while (xp < 0) {
+    xp = prompt("Digite um valor maior que zero!")
+}
+
+let nivel = "";
+
+if (xp <= 1000) {
+    nivel = "Ferro";
+} else if (xp <= 2000) {
+    nivel = "Bronze";
+} else if (xp <= 5000) {
+    nivel = "Prata";
+} else if (xp <= 7000) {
+    nivel = "Ouro";
+} else if (xp <= 8000) {
+    nivel = "Platina";
+} else if (xp <= 9000) {
+    nivel = "Ascendente";
+} else if (xp <= 10000) {
+    nivel = "Imortal";
+} else {
+    nivel = "Radiante";
+}
+
+console.log(`O Herói de nome ${nome} está no nível de ${nivel}`);
